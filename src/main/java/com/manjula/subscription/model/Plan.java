@@ -1,4 +1,12 @@
 package com.manjula.subscription.model;
 
-public class Plan {
+
+public enum Plan {
+    FREE,
+    BASIC,
+    PRO;
+
+    public boolean isPaid() {
+        return this == BASIC || this == PRO;
+    }
 }
